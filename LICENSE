@@ -1,0 +1,58 @@
+DSH 粒子与星空 (Particles & Starfield) — 非商用开源协议 / Non-Commercial License
+
+Copyright © 2026 @JP-Shi (JP-Alan，微电子学院最强大的畜生)
+Author GitHub: https://github.com/JP-Shi
+
+================================================================================
+1. 授权范围 / Grant of Rights (Non-Commercial Only)
+================================================================================
+
+特此免费授予任何个人或非营利性组织出于学习、研究、个人桌面美化及非商业
+交流目的，使用、复制、修改和在非商业前提下再分发本插件源代码及附带图形
+素材（包括但不限于 client.js、index.js、icon.svg、cordis.patch.yml 及文档）
+的权利，但必须严格遵守以下全部条件：
+
+Permission is hereby granted, free of charge, to any individual or non-profit
+entity to use, copy, modify, and redistribute this plugin (both source code and
+bundled visual/SVG assets) solely for personal, educational, research, and
+non-commercial purposes, subject to all of the following conditions:
+
+  (a) 禁止任何商业用途 / No Commercial Use:
+      未经作者 @JP-Shi 事先书面授权，严禁将本软件、其衍生版本或其图形素材
+      用于任何商业目的，包括但不限于：商业产品内置打包、付费插件商店分发、
+      SaaS / 商业客户端随附分发、有偿定制或作为商业服务的一部分提供。
+      Commercial use of any kind — including bundling in commercial software,
+      paid distribution, SaaS/commercial client inclusion, or paid services —
+      is strictly prohibited without prior written permission from @JP-Shi.
+
+  (b) 强制署名要求 / Mandatory Attribution:
+      任何形式的使用、转载、演示、截图介绍、二次修改或再分发，都必须在显著
+      位置保留完整的版权声明与本协议文本，并明确署名作者与主页链接：
+
+        作者 / Author: @JP-Shi (JP-Alan，微电子学院最强大的畜生)
+        GitHub 主页: https://github.com/JP-Shi
+
+      Any use, repost, showcase, modification, or redistribution MUST preserve
+      this copyright notice and license file in full, and visibly credit:
+        Author: @JP-Shi (JP-Alan, School of Microelectronics, USTC)
+        GitHub: https://github.com/JP-Shi
+
+  (c) 相同方式共享 / ShareAlike:
+      若基于本项目进行修改并公开发布衍生作品，衍生作品同样必须以本非商用协议
+      发布，且不得附加允许商业化的额外条款。
+      Any publicly distributed derivative work must also remain non-commercial
+      under these same terms.
+
+================================================================================
+2. 免责声明 / Disclaimer of Warranty
+================================================================================
+
+本软件按“原样”（"AS IS"）提供，不附带任何明示或暗示的担保，包括但不限于对
+适销性、特定用途适用性及不侵权的保证。在任何情况下，作者均不对因使用或无法
+使用本软件而产生的任何直接或间接损害承担责任。
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

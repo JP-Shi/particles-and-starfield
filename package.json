@@ -1,0 +1,39 @@
+{
+  "name": "dsh-particles-starfield",
+  "version": "1.2.2",
+  "description": "A lightweight UI beautification plugin for DeepSeek Harness (DSH): three-layer drifting starfield particles, dark-mode twinkling four-point stars, and diagonal meteors.",
+  "type": "module",
+  "author": "JP-Shi (https://github.com/JP-Shi)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JP-Shi/particles-and-starfield.git"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
